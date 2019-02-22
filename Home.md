@@ -5,7 +5,7 @@ Welcome to the WorldTimeAlarm wiki!
 - (Optional) You can also set different timezone, start/end date, day repeat, ringtone, vibration, snooze, label and color tag
 
 ## 2. What happens if set different timezone?
-- When you set different timezone, start/end date and time of the time picker are date and time of selected timezone.
+- Start/end date and time of the time picker are date and time of selected timezone.
 - App will show estimated time.
 
 ## 3. How to set start/end date?
