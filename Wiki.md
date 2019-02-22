@@ -1,3 +1,0 @@
-- English
-- Korean
-- Chinese
