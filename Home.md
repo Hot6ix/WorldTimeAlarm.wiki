@@ -25,5 +25,5 @@ Welcome to the WorldTimeAlarm wiki!
 - **Start date must not be earlier than today.**
 - **End date must not be earlier than start date.**
 - **Must set day repeat at least one.**
-- **If you set start and end date less than a week, must set valid time and day repeat.**
+- **If start to end date is less than a week, must set valid time and day repeat.**
 - If you set start and end date, alarm will be fired every repeat days from the start date to the end date.
