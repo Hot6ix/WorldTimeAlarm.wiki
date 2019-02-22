@@ -1,5 +1,3 @@
-Welcome to the WorldTimeAlarm wiki!
-
 ## 1. How to make an alarm?
 - Click + button, set time and click save... Done!
 - (Optional) You can also set different timezone, start/end date, day repeat, ringtone, vibration, snooze, label and color tag
