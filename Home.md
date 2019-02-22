@@ -1,5 +1,5 @@
 Welcome to the WorldTimeAlarm wiki!
 
-## Help
-## 도움말
-## 帮助
+### [Help](https://github.com/Hot6ix/WorldTimeAlarm/wiki/Help)
+### [도움말](https://github.com/Hot6ix/WorldTimeAlarm/wiki/도움말)
+### [帮助](https://github.com/Hot6ix/WorldTimeAlarm/wiki/帮助)
