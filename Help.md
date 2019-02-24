@@ -25,3 +25,5 @@
 - **Must set day repeat at least one.**
 - **If start to end date is less than a week, must set valid time and day repeat.**
 - Alarm will be fired every repeat days from the start date to the end date.
+
+### You can long click start/end date to remove.
