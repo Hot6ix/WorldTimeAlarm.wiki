@@ -8,6 +8,7 @@
 
 ## 3. How to set start/end date?
 - You can set only start or end date or both.
+- You can long click start/end date to remove.
 ### Only set start date
 - Start date is the day the alarm fires.
 - If you set only start date without setting end date and day repeat, alarm will be fired only once on start date.
@@ -25,5 +26,3 @@
 - **Must set day repeat at least one.**
 - **If start to end date is less than a week, must set valid time and day repeat.**
 - Alarm will be fired every repeat days from the start date to the end date.
-
-### You can long click start/end date to remove.
