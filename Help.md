@@ -36,4 +36,4 @@
 - You can set default timezone in setting and it will not be reset even if restarted.
 - You can click earth icon to add a timezone.
 - After add a timezone, app calculates time difference between base and added timezone and then shows converted date and time
-- You can swipe an alarm item right or left to remove in list.
+- You can swipe an timezone item right or left to remove in list.
