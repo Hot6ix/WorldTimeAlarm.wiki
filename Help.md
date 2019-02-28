@@ -26,3 +26,14 @@
 - **Must set day repeat at least one.**
 - **If start to end date is less than a week, must set valid time and day repeat.**
 - Alarm will be fired every repeat days from the start date to the end date.
+
+## 4. Remove an alarm
+- You can swipe an alarm item right or left to remove in list.
+
+## 5. Time Conversion
+- Click clock icon in tab, you can see base date, time and timezone.
+- You can change base date, time and timezone, but when you restart app, they will be reset.
+- You can set default timezone in setting and it will not be changed even if restarted.
+- You can click earth icon to add a timezone.
+- After add a timezone, app calculates time difference between base and added timezone and then shows converted date and time
+- You can swipe an alarm item right or left to remove in list.
