@@ -28,7 +28,7 @@
 - Alarm will be fired every repeat days from the start date to the end date.
 
 ## 4. Remove an alarm
-- You can swipe an alarm item right or left to remove in list.
+- You can swipe an alarm item to the right or left to remove in list.
 
 ## 5. Time Conversion
 - Click clock icon in tab, you can see base date, time and timezone.
@@ -36,4 +36,4 @@
 - You can set default timezone in setting and it will not be reset even if restarted.
 - You can click earth icon to add a timezone.
 - After add a timezone, app calculates time difference between base and added timezone and then shows converted date and time
-- You can swipe an timezone item right or left to remove in list.
+- You can swipe an timezone item to the right or left to remove in list.
