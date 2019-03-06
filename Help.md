@@ -11,7 +11,7 @@
 - You can long click start/end date to remove.
 ### Only set start date
 - Start date is the day the alarm fires.
-- If you set only start date without setting end date and day repeat, alarm will be fired only once on start date.
+- If you set only start date without setting end date and day repeat, alarm will be fired only once on start date.(Reserved alarm)
 - If you set start date and day repeat without setting end date, alarm will be fired every repeat days from the start date.
 
 ### Only set end date
@@ -25,7 +25,7 @@
 - **End date must not be earlier than start date.**
 - **Must set day repeat at least one.**
 - **If start to end date is less than a week, must set valid time and day repeat.**
-- Alarm will be fired every repeat days from the start date to the end date.
+- Alarm will be fired every repeat days from the start date to the end date.(Range alarm)
 
 ## 4. Remove an alarm
 - You can swipe an alarm item to the right or left to remove in list.
