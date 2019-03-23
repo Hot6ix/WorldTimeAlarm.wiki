@@ -37,3 +37,31 @@
 - You can click earth icon to add a timezone.
 - After add a timezone, app calculates time difference between base and added timezone and then shows converted date and time
 - You can swipe an timezone item to the right or left to remove in list.
+
+## 6. Apply time difference to repeat day(s)
+- Setting alarm with different time zone will change actual alarm time but not repeat day(s) by default.
+- Enabling this option in setting tab will reschedule all activated alarms and apply time difference to repeat day(s).
+
+  
+#### Example 1 (time difference doesn't affect repeat day(s))  
+
+|Option | Value |
+|---|---|
+|System time zone | London (GMT) | 
+|Alarm time zone | Los Angeles (GMT-7) |
+|Alarm time | 6:00 PM |
+|Alarm repeat day(s) | Wednesday |  
+
+#### Alarm will be fired on 1:00 AM every Wednesday.
+
+#### Example 2 (time difference affects repeat day(s))  
+
+|Option | Value |
+|---|---|
+|System time zone | London (GMT) | 
+|Alarm time zone | Los Angeles (GMT-7) |
+|Alarm time | 6:00 PM |
+|Alarm repeat day(s) | Wednesday |  
+
+#### Alarm will be fired on 1:00 AM every Thursday.
+
