@@ -1,0 +1,25 @@
+## Version 1.6.0
+### Fully support of summer time
+- In previous version, app supported summer time partially. Didn't provide exact date and time when user creates alarm with time zone that uses summer time. Also when user creates alarm with time zone that uses summer time and it schedules on summer time transition date, App changes time you set. It made users confused. 
+1. App will show exact date and time when alarm is set time zone that uses summer time. ([More](https://github.com/Hot6ix/WorldTimeAlarm/wiki/_new#show-more-details-of-next-date-and-time-of-alarm-in-alarm-creationmodification-view))
+2. App will never change the time anymore.
+3. 'Apply time difference to repeat day(s)' has been removed from the setting. It always applies to all alarms.
+\
+\
+**Please notice that date and time can be changed by time zone uses summer time in alarm or device's time zone uses summer time.**
+
+### Show more details of next date and time of alarm in alarm creation/modification view
+- App provides more details to prevent confusion. It supports summer time.
+1. Device's time zone
+2. Time difference between time zone user set and device's time zone
+3. Next date and time
+### Provides better date picker
+- Instead of using date picker dialog for start/end date, app is using date picker view. Just select tab and click date. If you want to remove, select the tab you want and select again. After you've made decision, click 'Apply'.
+
+### Small things
+- Time picker text size up
+- Improved label editing
+
+
+## Patch note below version 1.6.0
+- Click [here](https://github.com/Hot6ix/WorldTimeAlarm/wiki/Patch-Note-below-1.6.0) to see the patch note below version 1.6.0.
