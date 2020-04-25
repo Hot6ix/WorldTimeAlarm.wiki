@@ -51,7 +51,7 @@
 |Alarm time | 6:00 PM |
 |Alarm repeat | Wednesday |  
 
-#### Alarm will be fired on 1:00 AM every Thursday.
+#### `Alarm will be fired on 1:00 AM every Thursday.`
 
 #### Alarm Example 2
 
@@ -62,5 +62,5 @@
 |Alarm time | 3:00 PM |
 |Alarm repeat | Wednesday |  
 
-#### Alarm will be fired on 10:00 PM every Wednesday.
+#### `Alarm will be fired on 10:00 PM every Wednesday.`
 
