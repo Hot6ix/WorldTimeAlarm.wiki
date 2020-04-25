@@ -12,8 +12,8 @@
 \
 **`* Please notice that alarm date and time can be changed by time zone uses summer time in alarm or device time zone uses summer time.`**
 
-### Extension of saving setting in Time Conversion tab
-- Instead of remember only time zone, app provides a way to remember time zone, time and date now.
+### Extension of remember setting in Time Conversion tab
+- Instead of remember only time zone, app provides new option to remember time zone, time and date now.
 \
 \
 **1. 'Default time zone' has been removed from the setting.**
