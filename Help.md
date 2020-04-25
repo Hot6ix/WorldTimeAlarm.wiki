@@ -64,3 +64,14 @@
 
 #### `Alarm will be fired on 10:00 PM every Wednesday.`
 
+#### Alarm Example 3
+
+|Option | Value |
+|---|---|
+|System time zone | London (GMT) | 
+|Alarm time zone | Los Angeles (GMT-6, in Summer Time) |
+|Alarm time | 3:00 PM |
+|Alarm repeat | Wednesday |  
+
+#### `Alarm will be fired on 9:00 PM every Wednesday.`
+
