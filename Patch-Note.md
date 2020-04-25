@@ -1,6 +1,6 @@
 ## Version 1.6.0
 ### Fully support of summer time
-- In previous version, app supported summer time partially. Didn't provide exact date and time. Also when user creates alarm applies summer time and it schedules on summer time transition date, App changes time you set. It made users confused. 
+- In previous version, app supported summer time partially but didn't provide exact date and time. Also when user creates alarm applies summer time and it schedules on summer time transition date, App changes time you set. It made users confused. 
 \
 \
 **- Provides exact date and time when alarm is set time zone that uses summer time. ([More](https://github.com/Hot6ix/WorldTimeAlarm/wiki/Patch-Note#show-more-details-of-next-date-and-time-of-alarm-in-alarm-creationmodification-view))**
