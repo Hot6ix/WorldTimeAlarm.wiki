@@ -1,31 +1,30 @@
 ## 1. How to make an alarm?
 - Click + button, set time and click save... Done!
-- (Optional) You can also set different timezone, start/end date, day repeat, ringtone, vibration, snooze, label and color tag
+- (Optional) You can also set different timezone, start/end date, repeat, ringtone, vibration, snooze, label and color tag
 
-## 2. What happens if set different timezone?
-- Start/end date and time of the time picker are date and time of selected timezone.
-- App will show estimated time.
+## 2. What happens if set different timezone for alarm?
+- App will calculate difference between device time zone and time zone you set and will be fired. Also It reflects summer time if time zone you set or device time zone uses summer time. Not only time, but also date can be changed. 
 
-## 3. How to set start/end date?
+## 3. How the start date and end date work?
 - You can set only start or end date or both.
 - You can long click start/end date to remove.
 ### Only set start date
 - Start date is the day the alarm fires.
-- If you set only start date without setting end date and day repeat, alarm will be fired only once on start date.(Reserved alarm)
-- If you set start date and day repeat without setting end date, alarm will be fired every repeat days from the start date.
+- If you set only start date without setting end date and repeat, alarm will be fired only once on start date.(Reserved alarm)
+- If you set start date and repeat without setting end date, alarm will be fired every repeat from the start date.
 
 ### Only set end date
 - End date is the last day the alarm fires.
-- **Must set day repeat at least one.**
-- **If the end date is less than a week from today, must set valid time and day repeat.**
-- If you set end date and day repeat without setting start date, alarm will be fired every repeat days until the end date.
+- **Must set repeat at least one.**
+- **If the end date is less than a week from today, must set valid time and repeat.**
+- If you set end date and repeat without setting start date, alarm will be fired every repeat you set until the end date.
 
 ### Set start and end date
-- **Start date must not be earlier than today.**
-- **End date must not be earlier than start date.**
-- **Must set day repeat at least one.**
-- **If start to end date is less than a week, must set valid time and day repeat.**
-- Alarm will be fired every repeat days from the start date to the end date.(Range alarm)
+- **Start date should not be earlier than today.**
+- **End date should not be earlier than start date.**
+- **Must set repeat at least one.**
+- **If start to end date is less than a week, alarm will be fired everyday.**
+- Alarm will be fired every repeat you set from the start date to the end date.(Range alarm)
 
 ## 4. Remove an alarm
 - You can swipe an alarm item to the right or left to remove in list.
@@ -38,30 +37,30 @@
 - After add a timezone, app calculates time difference between base and added timezone and then shows converted date and time
 - You can swipe an timezone item to the right or left to remove in list.
 
-## 6. Apply time difference to repeat day(s)
+## 6. Apply time difference to repeat day(s) (Deprecated, Not available anymore)
 - Setting alarm with different time zone will change actual alarm time but not repeat day(s) by default.
 - Enabling this option in setting tab will reschedule all activated alarms and apply time difference to repeat day(s).
 
   
-#### Example 1 (time difference doesn't affect repeat day(s))  
+#### Alarm Example 1
 
 |Option | Value |
 |---|---|
 |System time zone | London (GMT) | 
 |Alarm time zone | Los Angeles (GMT-7) |
 |Alarm time | 6:00 PM |
-|Alarm repeat day(s) | Wednesday |  
-
-#### Alarm will be fired on 1:00 AM every Wednesday.
-
-#### Example 2 (time difference affects repeat day(s))  
-
-|Option | Value |
-|---|---|
-|System time zone | London (GMT) | 
-|Alarm time zone | Los Angeles (GMT-7) |
-|Alarm time | 6:00 PM |
-|Alarm repeat day(s) | Wednesday |  
+|Alarm repeat | Wednesday |  
 
 #### Alarm will be fired on 1:00 AM every Thursday.
+
+#### Alarm Example 2
+
+|Option | Value |
+|---|---|
+|System time zone | London (GMT) | 
+|Alarm time zone | Los Angeles (GMT-7) |
+|Alarm time | 3:00 PM |
+|Alarm repeat | Wednesday |  
+
+#### Alarm will be fired on 10:00 PM every Wednesday.
 
