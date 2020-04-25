@@ -48,6 +48,6 @@ Information provides is the list below.
 - Support localized time format
 - Removed icons of no ringtone, no vibration and no snooze
 - Improved date format in alarm list and time conversion list
-- Improved localized text
+- Improved translation
 ## Patch note below version 1.6.0
 - Click [here](https://github.com/Hot6ix/WorldTimeAlarm/wiki/Patch-Note-below-1.6.0) to see the patch note below version 1.6.0.
