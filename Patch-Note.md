@@ -1,3 +1,5 @@
+## Patch note below version 1.6.0
+- Click [here](https://github.com/Hot6ix/WorldTimeAlarm/wiki/Patch-Note-below-1.6.0) to see the patch note below version 1.6.0.
 ## Version 1.6.0
 ### Fully support of summer time
 - In previous version, app supported summer time partially but didn't provide exact date and time. Also when user creates alarm applies summer time and it schedules on summer time transition date, App changes time you set. It made users confused. 
@@ -49,5 +51,12 @@ Information provides is the list below.
 - Removed icons of no ringtone, no vibration and no snooze
 - Improved date format in alarm list and time conversion list
 - Improved translation
-## Patch note below version 1.6.0
-- Click [here](https://github.com/Hot6ix/WorldTimeAlarm/wiki/Patch-Note-below-1.6.0) to see the patch note below version 1.6.0.
+
+## Version 1.6.1 - 1.6.6
+- Fixed bugs
+
+## Version 1.6.7
+- Migrated from classic SQLite to Android Room
+- Show label on the alarm list
+- Fixed bugs
+- Added test code
