@@ -60,3 +60,6 @@ Information provides is the list below.
 - Show label on the alarm list
 - Fixed bugs
 - Added test code
+
+## Version 1.6.8 - 1.6.9
+- Fixed migration exception
