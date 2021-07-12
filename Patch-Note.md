@@ -63,3 +63,7 @@ Information provides is the list below.
 
 ## Version 1.6.8 - 1.6.9
 - Fixed migration exception
+
+## Version 1.7.0
+- Fixed crash when device changes orientation with day of week is selected
+- Fixed crash when user call 'New Alarm' from shortcut
