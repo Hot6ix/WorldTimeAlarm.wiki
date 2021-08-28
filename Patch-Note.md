@@ -1,3 +1,6 @@
+## Version 1.7.0
+- Fixed crash when device changes orientation with day of week is selected
+- Fixed crash when user call 'New Alarm' from shortcut
 ## Patch note below version 1.6.0
 - Click [here](https://github.com/Hot6ix/WorldTimeAlarm/wiki/Patch-Note-below-1.6.0) to see the patch note below version 1.6.0.
 ## Version 1.6.0
@@ -60,10 +63,3 @@ Information provides is the list below.
 - Show label on the alarm list
 - Fixed bugs
 - Added test code
-
-## Version 1.6.8 - 1.6.9
-- Fixed migration exception
-
-## Version 1.7.0
-- Fixed crash when device changes orientation with day of week is selected
-- Fixed crash when user call 'New Alarm' from shortcut
