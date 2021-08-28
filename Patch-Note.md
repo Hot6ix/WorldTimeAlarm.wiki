@@ -1,3 +1,8 @@
+## Version 1.7.1 - Planned
+- Optimized code
+- Bigger label text in both alarm list and wake up screen
+- Support 24 hour time format
+
 ## Version 1.7.0
 - Fixed crash when device changes orientation with day of week is selected
 - Fixed crash when user call 'New Alarm' from shortcut
