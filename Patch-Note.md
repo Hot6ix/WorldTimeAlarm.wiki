@@ -1,4 +1,8 @@
-## Version 1.7.1 - Planned
+## Version 1.7.2 - 1.7.4
+- update old libraries
+- replace using vibrator to vibrator manager when android device version is above 31
+
+## Version 1.7.1
 - Optimized code
 - Bigger label text in both alarm list and wake up screen
 - Support 24 hour time format
