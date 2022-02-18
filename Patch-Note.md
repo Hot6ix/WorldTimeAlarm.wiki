@@ -1,6 +1,7 @@
 ## Version 1.7.2 - 1.7.4
 - update old libraries
 - replace using vibrator to vibrator manager when android device version is above 31
+- update test code
 
 ## Version 1.7.1
 - Optimized code
