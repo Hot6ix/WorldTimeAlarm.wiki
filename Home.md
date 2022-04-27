@@ -9,3 +9,5 @@ If you have issue or suggestion about this app. Please [here](https://github.com
 
 ### [帮助](https://github.com/Hot6ix/WorldTimeAlarm/wiki/帮助)
 ### [变更记录](https://github.com/Hot6ix/WorldTimeAlarm/wiki/%E8%A1%A5%E4%B8%81%E8%AF%B4%E6%98%8E)
+
+### [알람 설정 플로우](https://github.com/Hot6ix/WorldTimeAlarm/wiki/Alarm-Scheduling-Flow-(Korean))
