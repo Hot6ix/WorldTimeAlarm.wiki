@@ -1,5 +1,5 @@
 # Welcome to the WorldTimeAlarm wiki!
-If you have any issue or suggestion for this app. Please visit [here](https://github.com/Hot6ix/WorldTimeAlarm/issues) to report or send email to md2ybh@gmail.com.
+If you have any issue or suggestion for this app. Please visit [here](https://github.com/Hot6ix/WorldTimeAlarm/issues) to report or send an email to md2ybh@gmail.com.
 
 ### [Help](https://github.com/Hot6ix/WorldTimeAlarm/wiki/Help)
 ### [Change log](https://github.com/Hot6ix/WorldTimeAlarm/wiki/Patch-Note)
